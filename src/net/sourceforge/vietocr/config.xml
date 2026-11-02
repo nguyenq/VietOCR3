@@ -2,7 +2,7 @@
 <!DOCTYPE properties SYSTEM "http://java.sun.com/dtd/properties.dtd">
 <properties>
     <comment>Configuration File</comment>
-    <entry key="TessVersion">5.5.3</entry>
+    <entry key="TessVersion">5.5.4</entry>
     <entry key="ReleaseDate">2026/11/01</entry>
     <entry key="Version">v6.22.0</entry>
 </properties>

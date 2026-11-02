@@ -374,4 +374,5 @@ Version 6.21.0 (27 July 2026)
 - Drop Windows 32-bit support
 
 Version 6.22.0 (1 November 2026)
+- Upgrade to Tesseract 5.5.4
 - Update dependencies
