@@ -3,6 +3,6 @@
 <properties>
     <comment>Configuration File</comment>
     <entry key="TessVersion">5.5.3</entry>
-    <entry key="ReleaseDate">2026/07/27</entry>
-    <entry key="Version">v6.21.0</entry>
+    <entry key="ReleaseDate">2026/11/01</entry>
+    <entry key="Version">v6.22.0</entry>
 </properties>

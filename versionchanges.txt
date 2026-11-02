@@ -371,3 +371,7 @@ Version 6.21.0 (27 July 2026)
 - Upgrade to Tesseract 5.5.3 (Tess4J 5.20.0)
 - Target Java 17
 - Update dependencies
+- Drop Windows 32-bit support
+
+Version 6.22.0 (1 November 2026)
+- Update dependencies
