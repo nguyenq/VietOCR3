@@ -15,6 +15,7 @@
  */
 package net.sourceforge.vietocr;
 
+import com.formdev.flatlaf.*;
 import java.awt.Window;
 import java.awt.event.*;
 import java.util.logging.Level;
@@ -36,6 +37,10 @@ public class GuiWithLaF extends GuiWithUILanguage {
                 updateLaF(ae.getActionCommand());
             }
         };
+        
+        // Register the FlatLaf themes with UIManager
+        FlatLightLaf.installLafInfo();
+        FlatDarkLaf.installLafInfo();
 
         // build Look and Feel submenu
         ButtonGroup groupLookAndFeel = new ButtonGroup();
